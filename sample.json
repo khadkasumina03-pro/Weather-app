@@ -1,0 +1,43 @@
+{
+  "coord": {
+    "lon": 85.324,
+    "lat": 27.7172
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 25.5,
+    "feels_like": 25.2,
+    "temp_min": 25.5,
+    "temp_max": 25.5,
+    "pressure": 1012,
+    "humidity": 45
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 2.5,
+    "deg": 180
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1724140800,
+  "sys": {
+    "type": 2,
+    "id": 2001465,
+    "country": "NP",
+    "sunrise": 1724115600,
+    "sunset": 1724162400
+  },
+  "timezone": 20700,
+  "id": 1283240,
+  "name": "Kathmandu",
+  "cod": 200
+}
